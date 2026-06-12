@@ -1,4 +1,4 @@
-# Superstore Power Bi Dashboard - Excel
+# Superstore Power BI Dashboard - Excel
 
 This project combines a Superstore business dataset, Python data preparation, and a Power BI dashboard to deliver an end-to-end analytics solution for sales, profitability, and customer insights.
 
